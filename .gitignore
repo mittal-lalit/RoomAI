@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+
+# Environment files (NEVER commit these - contain passwords/API keys)
+.env
+*.env
+
+# Build output
+dist/
+build/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+EOF
